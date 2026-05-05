@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ramanai"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "PyWavelets",
+    "matplotlib",
+    "scikit-learn",
+    "seaborn",
+    "ipykernel",
+    "nbconvert",
+    "dash",
+    "dash_bootstrap_components",
+    "torch",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pre-commit",
+    "black",
+    "ruff",
+    "mypy",
+    "nbqa",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+# Automatically include all packages under src/
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["evaluation", "ui", "models", "preprocessing"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "PLC0415"]
+ignore = ["E501"]
+per-file-ignores = {"*.ipynb" = ["E402"], "**/*nbqa_ipynb.py" = ["E402"]}
+
+[tool.ruff.lint.isort]
+combine-as-imports = true
+known-first-party = ["evaluation", "ui", "models", "preprocessing"]
+
+[tool.mypy]
+python_version = "3.10"
+mypy_path = "src"
+
+[tool.nbqa]
+# Tools that are allowed to modify notebooks in place:
+mutate = ["black"]
+# (Optional) don't touch autosaved checkpoints:
+exclude = ["**/.ipynb_checkpoints/**"]
+
+# Per-tool extra CLI options when run via nbqa:
+[tool.nbqa.addopts]
+black = ["--line-length=100", "--target-version=py310"]
+mypy  = ["--python-version=3.10"]

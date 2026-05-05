@@ -1,0 +1,43 @@
+ID_STORE_SELECTION_TRAINING_DATA = "train-data__store-selection"
+ID_STORE_UPLOADS_TRAINING_DATA = "train-data__store-uploads"
+
+ID_INTERNAL_DROPDOWN_TRAINING_DATA = "train-data__internal-dropdown"
+ID_INTERNAL_ADD_BTN_TRAINING_DATA = "train-data__internal-add-btn"
+ID_INTERNAL_SUMMARY_TRAINING_DATA = "train-data__internal-summary"
+ID_INTERNAL_LOADING_TRAINING_DATA = "train-data__internal-loading"
+ID_INTERNAL_AGG_METHOD_TRAINING_DATA = "train-data__internal-agg-method"
+ID_INTERNAL_AGG_GROUPSIZE_TRAINING_DATA = "train-data__internal-agg-groupsize"
+ID_INTERNAL_AGG_ALL_TRAINING_DATA = "train-data__internal-agg-all"
+ID_INTERNAL_AGG_DROP_REMAINDER_TRAINING_DATA = "train-data__internal-agg-drop-remainder"
+
+ID_UPLOAD_TRAINING_DATA = "train-data__upload"
+ID_UPLOAD_STATUS_TRAINING_DATA = "train-data__upload-status"
+ID_UPLOAD_ADD_BTN_TRAINING_DATA = "train-data__upload-add-btn"
+ID_UPLOAD_REMOVE_BTN_TRAINING_DATA = "train-data__upload-remove-btn"
+ID_UPLOAD_LOADING_TRAINING_DATA = "train-data__upload-loading"
+ID_UPLOAD_AGG_METHOD_TRAINING_DATA = "train-data__upload-agg-method"
+ID_UPLOAD_AGG_GROUPSIZE_TRAINING_DATA = "train-data__upload-agg-groupsize"
+ID_UPLOAD_AGG_ALL_TRAINING_DATA = "train-data__upload-agg-all"
+ID_UPLOAD_AGG_DROP_REMAINDER_TRAINING_DATA = "train-data__upload-agg-drop-remainder"
+
+ID_TABLE_TRAINING_DATA = "train-data__selection-table"
+ID_REMOVE_BTN_TRAINING_DATA = "train-data__remove-btn"
+ID_CLEAR_BTN_TRAINING_DATA = "train-data__clear-btn"
+ID_SELECT_ALL_BTN_TRAINING_DATA = "train-data__select-all"
+ID_CHECK_HIGHLIGHTED_BTN_TRAINING_DATA = "train-data__check-highlighted"
+ID_INVERT_BTN_TRAINING_DATA = "train-data__invert"
+ID_CONFIRM_BTN_TRAINING_DATA = "train-data__confirm-btn"
+ID_COUNTER_TRAINING_DATA = "train-data__counter"
+
+ID_GRAPH_TRAIN_DATA = "train-data__graph"
+ID_META_TRAIN_DATA = "train-data__meta"
+
+ID_NEXT_PAGE_TRAINING_DATA = "train-data__next-page"
+ID_NEXT_LINK_TRAINING_DATA = "train-data__next-link"
+
+ID_STORE_CONFIRMED_TRAINING_DATA = "train-data__store-confirmed"
+ID_UNLOCK_BTN_TRAINING_DATA = "train-data__unlock-btn"
+ID_URL_NAV_TRAINING_DATA = "train-data__url-nav"
+
+ID_LOAD_STORE_TRAINING_DATA = "train-data__load-state"
+ID_LOAD_INTERVAL_TRAINING_DATA = "train-data__load-interval"

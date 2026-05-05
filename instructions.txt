@@ -1,0 +1,41 @@
+========================================
+   RamanAI v1.2 — Instructions
+========================================
+
+ÉTAPE 1 — Installer Python (une seule fois)
+--------------------------------------------
+1. Va sur : https://www.python.org/downloads/
+2. Clique sur "Download Python"
+3. Lance l'installateur
+4. ⚠️  IMPORTANT : Coche la case "Add Python to PATH"
+   (en bas de la fenêtre d'installation)
+5. Clique "Install Now"
+
+
+ÉTAPE 2 — Lancer RamanAI
+--------------------------
+1. Double-clique sur : raman_ai.bat
+2. La première fois, attends 10-15 minutes (installation automatique des dépendances)
+3. Une fois démarré, Dash affiche un lien dans la fenêtre noire
+4. Clique sur le lien pour ouvrir l'application dans ton navigateur
+
+⚠️  Ne ferme pas la fenêtre noire pendant que tu utilises l'app
+    C'est elle qui fait tourner le serveur — pour quitter, ferme-la simplement
+
+
+PROBLÈMES FRÉQUENTS
+--------------------
+❌ "Python n'est pas installé ou pas dans le PATH"
+   → Refais l'Étape 1 en cochant bien "Add Python to PATH"
+
+❌ L'app ne s'ouvre pas dans le navigateur
+   → Ouvre ton navigateur et tape : http://127.0.0.1:8050
+   → Ou essaie : http://localhost:8050
+
+❌ La fenêtre noire se ferme avec un message d'erreur
+   → Lis le message affiché et contacte l'équipe technique
+
+❌ Autre problème
+   → Contacte l'équipe technique
+
+========================================

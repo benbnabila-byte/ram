@@ -1,0 +1,99 @@
+/* Page layout */
+:root {
+  --sidebar-width: 200px; /* change ça librement: 200, 220, 260, etc. */
+}
+
+/* Empêcher le scroll global */
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Shell principal */
+.app-shell {
+  display: flex;
+  height: 100vh;
+  background: white;
+}
+
+/* Sidebar */
+.sidebar-col {
+  width: var(--sidebar-width);
+  height: 100vh;
+  background-color: #f8f9fa;
+  border-right: 0px solid #d6d6d6;
+
+  overflow-y: auto;   /* 👈 scroll indépendant */
+  overflow-x: hidden;
+
+  position: relative;
+}
+
+/* Contenu principal */
+.content-col {
+  flex: 1;
+  height: 100vh;
+  min-width: 0;
+
+  overflow-y: auto;   /* 👈 scroll indépendant */
+  overflow-x: hidden;
+}
+
+/* Carte de contenu */
+.content-card {
+  height: 100%;
+  border-radius: 0;
+}
+
+/* Sidebar card */
+.sidebar-card {
+  height: 100vh;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+}
+
+.logo-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0px 0px 0px 0px;
+}
+
+.optech-logo {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Separation line */
+.sidebar-sep {
+  margin: 20px 0px 12px 0px;
+  opacity: 0.7;
+}
+
+/* Navigation */
+.sidebar-nav {
+  padding: 0px 0px 0px 0px;
+}
+
+.sidebar-link {
+  font-size: 1.2rem;
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+  padding-right: 12px !important;
+  border-radius: 8px !important;
+  color: #2c3e50 !important;
+}
+
+.sidebar-link:hover {
+  background-color: rgba(13,110,253,0.08) !important;
+  color: #0d6efd !important;
+  text-decoration: none;
+}
+
+.sidebar-link.active {
+  background-color: #0d6efd !important;
+  color: white !important;
+  font-weight: 600;
+}

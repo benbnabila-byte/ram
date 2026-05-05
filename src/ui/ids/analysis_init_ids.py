@@ -1,0 +1,22 @@
+ID_MODEL_LIST_ANALYSIS_INIT = "analysis-init-model-list"
+ID_SELECTED_KEY_STORE_ANALYSIS_INIT = "analysis-init-selected-key-store"
+ID_DETAIL_PANEL_ANALYSIS_INIT = "analysis-init-detail-panel"
+ID_CONFIRM_BTN_ANALYSIS_INIT = "analysis-init-confirm-btn"
+ID_UNLOCK_BTN_ANALYSIS_INIT = "analysis-init-unlock-btn"
+ID_NEXT_PAGE_ANALYSIS_INIT = "analysis-init-next-btn"
+ID_NEXT_LINK_ANALYSIS_INIT = "analysis-init-next-link"
+ID_LOCKED_STORE_ANALYSIS_INIT = "analysis-init-locked-store"
+ID_REFRESH_BTN_ANALYSIS_INIT = "analysis-init-refresh-btn"
+ID_LOADING_ANALYSIS_INIT = "analysis-init-loading"
+
+ID_DELETE_CONFIRM_MODAL_ANALYSIS_INIT = "analysis-init-delete-confirm-modal"
+ID_DELETE_CONFIRM_BTN_ANALYSIS_INIT = "analysis-init-delete-confirm-btn"
+ID_DELETE_KEY_STORE_ANALYSIS_INIT = "analysis-init-delete-key-store"
+
+ID_METRICS_STORE_ANALYSIS_INIT = "analysis-init-metrics-store"
+ID_CLF_VIEW_SELECT_ANALYSIS_INIT = "analysis-init-clf-view-select"
+ID_CLF_VIEW_CONTENT_ANALYSIS_INIT = "analysis-init-clf-view-content"
+ID_QUANT_VIEW_SELECT_ANALYSIS_INIT = "analysis-init-quant-view-select"
+ID_QUANT_VIEW_CONTENT_ANALYSIS_INIT = "analysis-init-quant-view-content"
+
+ID_META_STORE_ANALYSIS_INIT = "analysis-init-meta-store"
